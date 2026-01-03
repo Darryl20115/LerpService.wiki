@@ -7,11 +7,11 @@ LerpService is a library that allows you to create Lerps and easily modify them.
 ````lua
 LerpService.create(Object: BasePart,Cframe: CFrame,Goal: CFrame,LerpInfo: LerpInfo)
 ````
-Creates a lerp object.
-You should only pass 1 argument
-between Object or Cframe </br>
-If both are passed then LerpService will
-use the Object instead.
+**Creates a lerp object.**
+**You should only pass 1 argument**
+**between Object or Cframe </br>**
+**If both are passed then LerpService will**
+**use the Object instead.**
 
 ````lua
 LerpService.NewLerpInfo(duration: number,EasingStyle: Enum.EasingStyle,EasingDirection: Enum.EasingDirection,repeatCount: number,reverses: boolean,delayTime: number)
@@ -27,31 +27,31 @@ This lerp info should be passed to the ````LerpService.create()```` method.
 ````lua
 Lerp:Play(alpha: number)
 ````
-The lerp object will be played based on the alpha value.
+**The lerp object will be played based on the alpha value.**
 
 ````lua
 Lerp:Stop()
 ````
-The lerp object will be stopped.
+**The lerp object will be stopped.**
 
 ````lua
 Lerp:Delete()
 ````
-The lerp object will be deleted.
+**The lerp object will be deleted.**
 
 # Signals
 
 ````lua
 Lerp.Completed
 ````
-Whenever a lerp is completed this signal will recieve a message.
+**Whenever a lerp is completed this signal will recieve a message.**
 
 ````lua
 Lerp.Stopped
 ````
-Whenever a lerp is stopped this signal will recieve a message.
+**Whenever a lerp is stopped this signal will recieve a message.**
 
 ````lua
 Lerp.Deleted
 ````
-Whenever a lerp is deleted this signal will recieve a message.
+**Whenever a lerp is deleted this signal will recieve a message.**
