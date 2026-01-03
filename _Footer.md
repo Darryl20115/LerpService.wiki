@@ -1,8 +1,8 @@
-# LerpService
+### LerpService
 LerpService is a library that allows you to create Lerps and easily modify them.
+### 
 
-
-# Documentation
+### Documentation
 
 ````lua
 LerpService.create(Object: BasePart,Cframe: CFrame,Goal: CFrame,LerpInfo: LerpInfo)
